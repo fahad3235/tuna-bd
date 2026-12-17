@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tuna BD — টুনা | Bay of Bengal Tuna Guide</title>
+<meta name="description" content="Offline bilingual field guide to Bangladesh's Bay of Bengal tunas: species, identification, catch trend, landing log and quiz.">
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><div class="wrap">
+<div class="top"><div><p class="kicker" data-i="kicker"></p><h1 id="title"></h1><p id="sub" class="sub"></p></div>
+<button id="langBtn" class="lang" aria-label="Toggle language"></button></div>
+<nav id="tabs" aria-label="Sections"></nav>
+</div></header>
+<main class="wrap">
+<section id="tab-guide" class="tab"><h2 data-i="guideH"></h2><p class="note" data-i="guideNote"></p><div id="facts" class="grid"></div>
+<div class="panel"><h3 data-i="honestH"></h3><p data-i="honestP"></p></div></section>
+
+<section id="tab-species" class="tab hidden"><h2 data-i="spH"></h2>
+<div class="row"><input id="q" type="search" aria-label="Search species">
+<select id="kind" aria-label="Filter"><option value="all"></option><option value="neritic"></option><option value="oceanic"></option><option value="incidental"></option></select></div>
+<div id="spList" class="grid"></div><p id="spEmpty" class="note hidden"></p></section>
+
+<section id="tab-identify" class="tab hidden"><h2 data-i="idH"></h2><p class="note" data-i="idNote"></p>
+<div id="clues" class="grid small"></div><button id="idBtn" class="primary"></button><p id="idOut" class="result" role="status"></p></section>
+
+<section id="tab-catch" class="tab hidden"><h2 data-i="catchH"></h2><p class="note" data-i="catchNote"></p>
+<div class="panel"><label><span data-i="prevL"></span><input id="prevT" type="number" min="0" step="any" value="15051"></label>
+<label><span data-i="currL"></span><input id="currT" type="number" min="0" step="any" value="14493"></label>
+<button id="catchBtn" class="primary"></button><p id="catchOut" class="result" role="status"></p></div>
+<div class="panel"><h3 data-i="convH"></h3><label><span data-i="kgL"></span><input id="kg" type="number" min="0" step="any" value="1000"></label>
+<button id="convBtn" class="primary"></button><p id="convOut" class="result" role="status"></p></div></section>
+
+<section id="tab-log" class="tab hidden"><h2 data-i="logH"></h2><p class="note" data-i="logNote"></p>
+<div class="panel"><label><span data-i="dateL"></span><input id="lDate" type="date"></label>
+<label><span data-i="placeL"></span><input id="lPlace" type="text" maxlength="80"></label>
+<label><span data-i="speciesL"></span><select id="lSpecies"></select></label>
+<label><span data-i="countL"></span><input id="lCount" type="number" min="1" max="100000" step="1" value="1"></label>
+<button id="lAdd" class="primary"></button><p id="lMsg" class="result" role="status"></p></div>
+<p id="lStats" class="note"></p><div id="lList"></div>
+<div class="row"><button id="lExport"></button><button id="lErase" class="danger"></button></div>
+<textarea id="lJson" rows="4" aria-label="Export / import JSON"></textarea>
+<button id="lImport"></button></section>
+
+<section id="tab-quiz" class="tab hidden"><h2 data-i="quizH"></h2><div id="quizBox"></div>
+<button id="qBtn" class="primary"></button><p id="qOut" class="result" role="status"></p></section>
+</main>
+<footer class="wrap"><p data-i="foot"></p><p class="src">Sources: IOTC Bangladesh National Reports 2020/2024/2025 (iotc.org); New Age, “Bangladesh trails behind as global tuna industry thrives”. Checked 2026-12-17.</p></footer>
+<script src="js/app.js"></script></body></html>
